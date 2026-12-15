@@ -1,10 +1,10 @@
 {
     "homepage": "https://pixpinapp.com/",
     "description": "功能强大、简单易用的截图与贴图工具，帮你提高效率",
-    "version": "3.7.4.5",
+    "version": "3.7.4.8",
     "license": "Freeware",
-    "url": "https://down.pixpin.cn/PixPin_win_3.7.4.5.exe",
-    "hash": "853666697af22dfe3decba1c9ea7dbf732177fed1a202e3336cd9d35ced51513",
+    "url": "https://down.pixpin.cn/PixPin_win_3.7.4.8.exe",
+    "hash": "5bcee84ea53835ec0bf7e7a7f03275b451802ac898ef1a9561d005afc2bb7e47",
     "innosetup": true,
     "shortcuts": [
         [
