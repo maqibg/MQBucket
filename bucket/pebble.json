@@ -1,12 +1,12 @@
 {
-    "version": "0.3.0",
+    "version": "0.3.1",
     "description": "基于 Tauri 的现代邮件客户端，支持 IMAP、搜索索引与凭据加密存储",
     "homepage": "https://github.com/QingJ01/Pebble",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/QingJ01/Pebble/releases/download/v0.3.0/Pebble_0.3.0_x64-setup.exe#/dl.7z",
-            "hash": "8b72139d250a6d7d6e24d890065d1f1c9a555f8a65c6862e21570b780b33c951"
+            "url": "https://github.com/QingJ01/Pebble/releases/download/v0.3.1/Pebble_0.3.1_x64-setup.exe#/dl.7z",
+            "hash": "ae0bb436268914d906a7c953cea000b05cfc2ef21baa0c3eefc0e465d5a7d502"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
