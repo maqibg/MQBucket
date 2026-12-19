@@ -1,5 +1,5 @@
 {
-    "version": "1.1.10",
+    "version": "1.1.11",
     "description": "Go Music DL 的桌面图形外壳，后端由 Web 与 TUI 驱动",
     "homepage": "https://github.com/guohuiyuan/go-music-dl",
     "license": "AGPL-3.0-only",
@@ -15,8 +15,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go_windows_amd64.zip",
-            "hash": "6eb756b9d1405cc568864615c456c81718e84f3c30547eef3c81b86e3456ac16"
+            "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.11/music-dl-desktop-go_windows_amd64.zip",
+            "hash": "d19e100273d32b99213ab0614e4e9941a73fae0c8117cc9942b7e6a42855e319"
         }
     },
     "pre_install": [
