@@ -1,10 +1,10 @@
 {
-    "version": "1.6.3",
+    "version": "1.6.4",
     "description": "通用 AI IDE 账号管理工具",
     "homepage": "https://github.com/jlcodes99/cockpit-tools/",
     "license": "Unknown",
-    "url": "https://github.com/jlcodes99/cockpit-tools/releases/download/v1.6.3/Cockpit.Tools_1.6.3_x64-setup.exe#/dl.7z",
-    "hash": "5dfc2ed9fa436384d7ea7493b55f585c6c42d0657ea26fb2cb46c3fb9312f658",
+    "url": "https://github.com/jlcodes99/cockpit-tools/releases/download/v1.6.4/Cockpit.Tools_1.6.4_x64-setup.exe#/dl.7z",
+    "hash": "14e9fbc8018ed8a56f6a265c6565cf36d9c56c1714484ad0d3a8876dd2e0bbde",
     "shortcuts": [
         [
             "cockpit-tools.exe",
