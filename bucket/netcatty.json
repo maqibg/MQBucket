@@ -1,5 +1,5 @@
 {
-    "version": "1.2.3",
+    "version": "1.2.4",
     "description": "现代 SSH 管理与终端应用，支持主机分组、SFTP、密钥链与端口转发",
     "homepage": "https://github.com/binaricat/Netcatty",
     "license": "GPL-3.0-or-later",
@@ -12,8 +12,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/binaricat/Netcatty/releases/download/v1.2.3/Netcatty-1.2.3-win-x64.exe#/dl.7z",
-            "hash": "7b1c1e75aa08aea22831f7e2028cfe31a2bb48d1a65f5f9feee37c95fdd9e170"
+            "url": "https://github.com/binaricat/Netcatty/releases/download/v1.2.4/Netcatty-1.2.4-win-x64.exe#/dl.7z",
+            "hash": "37b5803b8d61c49509c0cec05f8fd06e1e6998c595de33e1adc899f26868f7f9"
         }
     },
     "pre_install": [
