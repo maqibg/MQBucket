@@ -1,5 +1,5 @@
 {
-    "version": "2.5.6",
+    "version": "2.5.7",
     "description": "原生 Rust SSH 终端与 DevOps 工作台，支持 SFTP、AI、端口转发与插件",
     "homepage": "https://github.com/AnalyseDeCircuit/oxideterm",
     "license": "GPL-3.0-only",
@@ -12,8 +12,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.5.6/OxideTerm_2.5.6_windows_x64-setup.exe#/dl.7z",
-            "hash": "f9350253e198e3b885b233ce37983a0a503d2076620a54d392d9f82ecb5174de"
+            "url": "https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.5.7/OxideTerm_2.5.7_windows_x64-setup.exe#/dl.7z",
+            "hash": "11ef2d07fe79ccdc0733b1bc452c9d47cdab14a27073055f1cb5424f9f873981"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
