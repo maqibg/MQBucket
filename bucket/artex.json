@@ -1,0 +1,66 @@
+{
+    "version": "0.3.42",
+    "description": "AI 自主渗透测试系统，Go 后端与内嵌 Next.js 前端打包为单个服务程序",
+    "homepage": "https://github.com/RuoJi6/ARTEX",
+    "license": "AGPL-3.0-only",
+    "notes": [
+        "ARTEX 是本地 Web 服务，启动后打开 http://127.0.0.1:8787（首次进入 /setup 创建管理员）；默认同时监听流量录制代理 127.0.0.1:8788",
+        "运行依赖 PostgreSQL：先创建数据库和账号，再编辑 $persist_dir\\config.json 的 database 字段（默认 127.0.0.1:5432，user/dbname 均为 artex）；也可用 ARTEX_PG_DSN 环境变量",
+        "Scoop 持久化 config.json 和 data 目录（任务工作区、会话、证据、流量、MITM CA 证书等）；skills 为随包资源，升级时由新版本替换",
+        "开始菜单 ARTEX 或 artex-server 命令通过上游 start.bat 守护启动（崩溃自动重启，并支持页面恢复备份后的重启）；artex 命令直接运行 artex.exe",
+        "升级请用 scoop update artex；不要使用页面内的一键更新或回滚，它会直接替换 Scoop 管理的二进制，且绕过 Scoop 的版本与哈希记录",
+        "升级前请备份 PostgreSQL 数据库和持久化目录；卸载不会删除 persist 中的数据"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/RuoJi6/ARTEX/releases/download/v0.3.42/artex-0.3.42-windows-amd64.zip",
+            "hash": "d48e4bdd67c68d230ea483e3ecdd9e6f9b3bacc50cab18ac1c3fb0392fe26c70",
+            "extract_dir": "artex-0.3.42-windows-amd64"
+        }
+    },
+    "pre_install": [
+        "if (-not (Test-Path -LiteralPath \"$dir\\config.json\")) {",
+        "    $config = [ordered]@{",
+        "        database = [ordered]@{ host = '127.0.0.1'; port = 5432; user = 'artex'; password = ''; dbname = 'artex'; sslmode = 'disable' }",
+        "    } | ConvertTo-Json -Depth 4",
+        "    [IO.File]::WriteAllText((Join-Path $dir 'config.json'), $config + [Environment]::NewLine, [Text.UTF8Encoding]::new($false))",
+        "}"
+    ],
+    "bin": [
+        "artex.exe",
+        [
+            "start.bat",
+            "artex-server"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "start.bat",
+            "ARTEX"
+        ]
+    ],
+    "env_set": {
+        "ARTEX_CONFIG": "$persist_dir\\config.json"
+    },
+    "persist": [
+        "data",
+        "config.json"
+    ],
+    "suggest": {
+        "PostgreSQL": "postgresql"
+    },
+    "checkver": {
+        "github": "https://github.com/RuoJi6/ARTEX"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/RuoJi6/ARTEX/releases/download/v$version/artex-$version-windows-amd64.zip",
+                "extract_dir": "artex-$version-windows-amd64"
+            }
+        },
+        "hash": {
+            "mode": "download"
+        }
+    }
+}
