@@ -1,5 +1,5 @@
 {
-    "version": "0.10.0",
+    "version": "0.10.1",
     "description": "全球首个开源 AI 原生矢量设计工具，支持并发 Agent Teams，是 Pencil 的 Design-as-Code 替代方案",
     "homepage": "https://github.com/ZSeven-W/openpencil",
     "license": "MIT",
@@ -11,8 +11,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ZSeven-W/openpencil/releases/download/v0.10.0/openpencil-desktop-windows-x86_64.zip",
-            "hash": "83a19798debb636e651ab1cec33c6570991db8bb7b86d1899f058374c935be41"
+            "url": "https://github.com/ZSeven-W/openpencil/releases/download/v0.10.1/openpencil-desktop-windows-x86_64.zip",
+            "hash": "eff76d40d5ff7a12cfe088445b8de13db71ad6d61856e63e81ef25f3fe4e3adb"
         }
     },
     "bin": [
