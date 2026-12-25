@@ -1,5 +1,5 @@
 {
-    "version": "0.3.43",
+    "version": "0.3.44",
     "description": "AI 自主渗透测试系统，Go 后端与内嵌 Next.js 前端打包为单个服务程序",
     "homepage": "https://github.com/RuoJi6/ARTEX",
     "license": "AGPL-3.0-only",
@@ -13,9 +13,9 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/RuoJi6/ARTEX/releases/download/v0.3.43/artex-0.3.43-windows-amd64.zip",
-            "hash": "e1f6d7d98dd91e3981dc6a848a11d61a33c18d09a3d9f6d22431beccb3eb3706",
-            "extract_dir": "artex-0.3.43-windows-amd64"
+            "url": "https://github.com/RuoJi6/ARTEX/releases/download/v0.3.44/artex-0.3.44-windows-amd64.zip",
+            "hash": "069711cb3827e0f093f50ea8ec679fd419570adc628dffd10c1b1ddd8b2aa636",
+            "extract_dir": "artex-0.3.44-windows-amd64"
         }
     },
     "pre_install": [
