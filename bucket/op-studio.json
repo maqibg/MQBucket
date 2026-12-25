@@ -1,30 +1,30 @@
 {
     "version": "0.11.0",
-    "description": "全球首个开源 AI 原生矢量设计工具，支持并发 Agent Teams，是 Pencil 的 Design-as-Code 替代方案",
-    "homepage": "https://github.com/ZSeven-W/openpencil",
+    "description": "OP Studio（原 OpenPencil）：开源 AI 原生矢量设计工具，支持原型与可编辑 3D 场景，内置 MCP 服务器与 GLB 导出",
+    "homepage": "https://github.com/ZSeven-W/op-studio",
     "license": "MIT",
     "notes": [
-        "OpenPencil 是一个开源 AI 原生矢量设计工具（0.8.0 起由 Electron 重写为 Rust 原生程序）",
-        "用户数据目录 1：%APPDATA%\\openpencil\\（settings.json、window.json、主题预设等）",
-        "用户数据目录 2：%USERPROFILE%\\.openpencil\\（ui.json、git-auth.json、MCP 端口等）",
+        "OP Studio 是原 OpenPencil 的新名称，为 Rust 原生桌面程序；桌面端可执行文件仍名为 openpencil-desktop.exe，数据目录也沿用 openpencil 命名",
+        "用户数据目录 1：%APPDATA%\\openpencil\\（window.json、theme-presets.json、uikits.json 等）",
+        "用户数据目录 2：%USERPROFILE%\\.openpencil\\（ui.json、agents.json、MCP 端口、日志等）",
         "本包会将这两个目录持久化到 Scoop 的 persist，并在原路径创建 Junction 指向 persist"
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ZSeven-W/openpencil/releases/download/v0.11.0/openpencil-desktop-windows-x86_64.zip",
+            "url": "https://github.com/ZSeven-W/op-studio/releases/download/v0.11.0/openpencil-desktop-windows-x86_64.zip",
             "hash": "c93bd0f7b88f8952ec8a5bbdd5f5a7c9c7cbd0b4dc43a3b1ee9463c8325b2174"
         }
     },
     "bin": [
         [
             "openpencil-desktop.exe",
-            "openpencil"
+            "op-studio"
         ]
     ],
     "shortcuts": [
         [
             "openpencil-desktop.exe",
-            "OpenPencil"
+            "OP Studio"
         ]
     ],
     "post_install": [
@@ -69,15 +69,11 @@
         "data",
         "dotopenpencil"
     ],
-    "checkver": {
-        "url": "https://api.github.com/repos/ZSeven-W/openpencil/releases",
-        "jsonpath": "$[0].tag_name",
-        "regex": "v(?<version>[\\d.]+)"
-    },
+    "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/ZSeven-W/openpencil/releases/download/v$version/openpencil-desktop-windows-x86_64.zip"
+                "url": "https://github.com/ZSeven-W/op-studio/releases/download/v$version/openpencil-desktop-windows-x86_64.zip"
             }
         },
         "hash": {
