@@ -1,5 +1,5 @@
 {
-    "version": "1.2.0",
+    "version": "1.5.0",
     "description": "面向开发者与 AI Agent 的开源流量调试工作台，可筛选业务异常、修改请求并分享排查现场",
     "homepage": "https://github.com/Yricky/proxycrab",
     "license": "MIT",
@@ -12,8 +12,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Yricky/proxycrab/releases/download/v1.2.0/proxy-crab-t_1.2.0_x64-setup.exe#/dl.7z",
-            "hash": "9ecdd89c8015912b6181ab2de315422cb4c9d21e794ce0acf6032d80ab3cdb39",
+            "url": "https://github.com/Yricky/proxycrab/releases/download/v1.5.0/ProxyCrab_1.5.0_x64-setup.exe#/dl.7z",
+            "hash": "2ef56568a9228a5f19514fc7d9c73aad7a02e872cfac05887e4daecf95410542",
             "pre_install": "Remove-Item \"$dir\\`$*\" -Force -Recurse -ErrorAction SilentlyContinue"
         }
     },
@@ -61,7 +61,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/Yricky/proxycrab/releases/download/v$version/proxy-crab-t_$version_x64-setup.exe#/dl.7z"
+                "url": "https://github.com/Yricky/proxycrab/releases/download/v$version/ProxyCrab_$version_x64-setup.exe#/dl.7z"
             }
         }
     }

@@ -1,31 +1,32 @@
 {
-    "version": "1.5.0.6",
+    "version": "2.12.0",
     "description": "👻 在Windows上统计软件使用时长和网站浏览时长",
-    "homepage": "https://github.com/Planshit/Tai",
+    "homepage": "https://github.com/woijfwefw/Tai",
     "license": {
         "identifier": "MIT license",
-        "url": "https://github.com/Planshit/Tai/blob/master/LICENSE"
+        "url": "https://github.com/woijfwefw/Tai/blob/master/LICENSE"
     },
     "notes": ".NET Framework 4.6.1 is required.",
-    "url": "https://github.com/Planshit/Tai/releases/download/1.5.0.6/Tai1.5.0.6.zip",
-    "hash": "7d55788ab79ecf7893ee5e160496698bc772511d9600336524d1858369766327",
+    "url": "https://github.com/woijfwefw/Tai/releases/download/v2.12.0/Tai_2.12.0_x64_portable.zip",
+    "hash": "57112388907d4c4465650fd470d76c3c4ceb71fd9b21e7d8f73217d2c4b4153d",
     "shortcuts": [
         [
-            "tai.exe",
+            "Tai\\tai-app.exe",
             "Tai"
         ]
     ],
     "persist": [
-        "AppIcons",
-        "Data",
-        "Log"
+        "Tai\\AppIcons",
+        "Tai\\Data",
+        "Tai\\Log"
     ],
     "checkver": {
-        "url": "https://api.github.com/repos/Planshit/Tai/releases",
-        "jsonpath": "$[0].assets[*].browser_download_url",
-        "regex": "/releases/download/([\\d.]+)/(?<file>.*?\\.zip)"
+        "github": "https://github.com/woijfwefw/Tai"
     },
     "autoupdate": {
-        "url": "https://github.com/Planshit/Tai/releases/download/$version/$matchFile"
+        "url": "https://github.com/woijfwefw/Tai/releases/download/v$version/Tai_$version_x64_portable.zip",
+        "hash": {
+            "url": "$url.sha256"
+        }
     }
 }
