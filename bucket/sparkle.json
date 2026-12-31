@@ -1,5 +1,5 @@
 {
-    "version": "1.26.11",
+    "version": "1.26.12",
     "description": "又一款 Mihomo 图形客户端",
     "homepage": "https://github.com/xishang0128/sparkle",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-windows-1.26.11-x64-portable.7z",
-            "hash": "bdd0dc2b96dde5ac311808ae0a7b1ba0b5ee70593d2e3c8b6a1e7bbd2671c2f9"
+            "url": "https://github.com/xishang0128/sparkle/releases/download/1.26.12/sparkle-windows-1.26.12-x64-portable.7z",
+            "hash": "8dfa68ed57eac1073fd8bc0cd255a7d9c8bd92093faa1ea155d621a30940df98"
         }
     },
     "pre_install": [
