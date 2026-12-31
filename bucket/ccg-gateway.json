@@ -1,5 +1,5 @@
 {
-    "version": "2.4.1",
+    "version": "2.4.2",
     "description": "面向 Claude Code、Codex 与 Gemini CLI 的智能模型网关",
     "homepage": "https://github.com/mos1128/ccg-gateway",
     "license": "MIT",
@@ -7,8 +7,8 @@
         "CCG Gateway 提供统一代理接口、负载均衡和自动故障转移",
         "技术栈: Python 3.10+, FastAPI, Vue 3.5+"
     ],
-    "url": "https://github.com/mos1128/ccg-gateway/releases/download/v2.4.1/ccg-gateway.exe",
-    "hash": "6477ffa2e12b9d153f060602f44f7313537cb2e1375b6de5ab508cb6574b8705",
+    "url": "https://github.com/mos1128/ccg-gateway/releases/download/v2.4.2/ccg-gateway.exe",
+    "hash": "9ee18e6ef3a97616ed3bfeba8dcc8dd8be74a809337aae16b2aee4a787b6b02f",
     "bin": "ccg-gateway.exe",
     "shortcuts": [
         [
