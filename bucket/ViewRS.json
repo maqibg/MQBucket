@@ -1,5 +1,5 @@
 {
-    "version": "0.3.0",
+    "version": "0.3.1",
     "description": "纯原生极简 GPU 加速图片查看器（Rust + GPUI），支持 SVG/JXL、EXIF/GPS/AI 元数据、裁剪、转换与打印",
     "homepage": "https://github.com/pandaJS404/ViewRS",
     "license": {
@@ -14,9 +14,9 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pandaJS404/ViewRS/releases/download/v0.3.0/ViewRS-v0.3.0-windows-x64.zip",
-            "hash": "1b495b39d5e7e943b5ae8d136ddff89a505977fbea26b02c33785bb6376833b3",
-            "extract_dir": "ViewRS-v0.3.0-windows-x64"
+            "url": "https://github.com/pandaJS404/ViewRS/releases/download/v0.3.1/ViewRS-v0.3.1-windows-x64.zip",
+            "hash": "e2ff8bc67ab59fbad1f4573460fc5b1a967572fff710e6a7e9a50e0928e64c8f",
+            "extract_dir": "ViewRS-v0.3.1-windows-x64"
         }
     },
     "bin": "viewrs.exe",
