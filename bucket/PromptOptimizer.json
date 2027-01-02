@@ -1,5 +1,5 @@
 {
-    "version": "2.19.5",
+    "version": "2.20.0",
     "description": "AI 提示词优化工具：在多模型供应商下优化、迭代与管理提示词",
     "homepage": "https://github.com/linshenkx/prompt-optimizer",
     "license": "AGPL-3.0-only",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/linshenkx/prompt-optimizer/releases/download/v2.19.5/PromptOptimizer-2.19.5-win-x64.zip",
-            "hash": "c22759cba1869e5ea680233139042851cf17808e2922bb89951e617280c693e7"
+            "url": "https://github.com/linshenkx/prompt-optimizer/releases/download/v2.20.0/PromptOptimizer-2.20.0-win-x64.zip",
+            "hash": "71aa518cff53596e3b0b3234e1a7e979d1afdb270d8b8ab15a9d59f394918fde"
         }
     },
     "bin": "PromptOptimizer.exe",
