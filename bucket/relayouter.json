@@ -1,5 +1,5 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "description": "基于 Magpie 的原生桌面客户端，集中管理 AI 模型、账号、用量与本地网关路由",
     "homepage": "https://github.com/KHWLGH/Relayouter",
     "license": "MIT",
@@ -13,12 +13,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/KHWLGH/Relayouter/releases/download/v0.2.0/Relayouter-0.2.0-windows-amd64.tar.gz",
-            "hash": "1af94857453b00f0347c23a6cccf3c4310f935f1adc61de3b5cc56907f6d8fb2"
+            "url": "https://github.com/KHWLGH/Relayouter/releases/download/v0.3.0/Relayouter-0.3.0-windows-amd64.tar.gz",
+            "hash": "8299ceb49488149f7d089763d7bbe59e525047f2347c56837b2b587d30aea02e"
         },
         "arm64": {
-            "url": "https://github.com/KHWLGH/Relayouter/releases/download/v0.2.0/Relayouter-0.2.0-windows-arm64.tar.gz",
-            "hash": "009ca2091daeb4b8e43ca1ecef08d752c69835936a21c7ccd1176ab07ff69e7e"
+            "url": "https://github.com/KHWLGH/Relayouter/releases/download/v0.3.0/Relayouter-0.3.0-windows-arm64.tar.gz",
+            "hash": "6a6e51e27b39cb386c3c7da12dcab1e722629b972081392169a84dfeff97bd8c"
         }
     },
     "bin": [
