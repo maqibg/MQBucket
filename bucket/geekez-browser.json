@@ -1,12 +1,12 @@
 {
-    "version": "1.8.3",
+    "version": "1.8.4",
     "description": "面向电商运营与多账号管理的指纹隐匿浏览器，内置 Xray 代理支持",
     "homepage": "https://github.com/EchoHS/GeekezBrowser",
     "license": "CC-BY-NC-SA-4.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/EchoHS/GeekezBrowser/releases/download/v1.8.3/GeekEZ.Browser-1.8.3-x64-portable.zip",
-            "hash": "929685b232f068b04a4326aad07c3b7bd403ef6e73c952140671efdce8b38881",
+            "url": "https://github.com/EchoHS/GeekezBrowser/releases/download/v1.8.4/GeekEZ.Browser-1.8.4-x64-portable.zip",
+            "hash": "ab39d069286b16a15e952f24a8267bb4f181778b89a38202acf646e10243cc06",
             "bin": "GeekEZ Browser.exe"
         }
     },
